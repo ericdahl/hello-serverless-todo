@@ -14,5 +14,5 @@ def index(event, context):
 
     return {
         "statusCode": 200,
-        "body": response["Items"]
+        "body": json.dumps(response["Items"])
     }
