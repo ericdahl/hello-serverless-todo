@@ -22,7 +22,7 @@ service: hello-serverless-todo
 
 provider:
   name: aws
-  runtime: python3.7
+  runtime: python3.13
 
   # TODO: per-function IAM role?
   iamRoleStatements:
